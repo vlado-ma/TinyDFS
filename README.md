@@ -16,10 +16,18 @@ TinyDFS is a distributed log storage.
 
 ## Build
 
-Run build command within the root repository directory (use Linux bash/Git bash):
+From the repository root, run the following command in Bash:
 
 ```bash
 make
+```
+
+On Windows, run the batch file from Command Prompt or PowerShell with Go on
+your `PATH`. This builds the same four targets as `make` without requiring Bash
+or Make. The Windows executable is `build\tinydfs-amd64-windows.exe`.
+
+```powershell
+.\build.bat
 ```
 
 ## Run
